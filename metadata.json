@@ -1,0 +1,5 @@
+{
+  "name": "The Rolling Feast - Food Truck Ordering",
+  "description": "A modern e-commerce application for a food truck, allowing customers to browse the menu, add items to their cart, and place an order for pickup. Features an AI-powered 'Chef's Suggestion' using the Gemini API to recommend menu pairings.",
+  "requestFramePermissions": []
+}
